@@ -1,0 +1,11 @@
+modelo,contra,DM (quadrática),p (quadrática),DM (absoluta),p (absoluta)
+Regressão A,Ingênuo,-0.5862,0.5615,0.0782,0.9381
+Regressão B,Ingênuo,-1.4949,0.1439,-1.3266,0.1932
+Floresta aleatória,Ingênuo,-0.6737,0.5049,-0.0759,0.9399
+XGBoost,Ingênuo,-0.4223,0.6754,0.4011,0.6908
+LSTM,Ingênuo,-1.3147,0.1972,-1.3958,0.1716
+Ingênuo,Regressão B,1.4949,0.1439,1.3266,0.1932
+Regressão A,Regressão B,2.0744,0.0455,2.0574,0.0472
+Floresta aleatória,Regressão B,1.8011,0.0803,1.5581,0.1282
+XGBoost,Regressão B,2.0593,0.047,2.0032,0.053
+LSTM,Regressão B,1.337,0.1898,0.5041,0.6174
