@@ -7,10 +7,16 @@ O projeto compara modelos de previsão do preço médio mensal do **Indicador do
 regra ingênua, regressão linear com defasagem (com e sem dummies mensais), floresta aleatória, XGBoost e LSTM, além de um GARCH(1,1)
 para a volatilidade. Os últimos 36 meses da amostra (nov/2023 a out/2026) formam o período de teste fora da amostra.
 
+## Principais resultados
+
+No teste de 36 meses, a regressão com uma defasagem e dummies mensais teve o menor erro (RMSE 15,5% menor que o da regra ingênua), seguida pela LSTM (9,3% menor). Floresta aleatória e XGBoost ficaram próximos da regra ingênua. O teste de Diebold-Mariano não rejeita a igualdade de acurácia frente à regra ingênua (n = 36). Os resultados se mantêm nas verificações de robustez. Detalhes no artigo.
+
 ## Estrutura
 
 | Pasta / arquivo | Conteúdo |
 | --- | --- |
+| `artigo/Artigo_Etapa3_boi_gordo.pdf` | Rascunho do artigo científico (IMRaD, ABNT) – versão em PDF |
+| `artigo/Artigo_Etapa3_boi_gordo.docx` | Rascunho do artigo – versão editável (Word) |
 | `notebooks/etapa2_eda_modelagem.ipynb` | Etapa 2: análise exploratória, teste ADF e regressões A e B |
 | `notebooks/etapa3_resultados_robustez.ipynb` | Etapa 3: PACF, diagnósticos, GARCH, ML, LSTM, Diebold-Mariano e robustez |
 | `dados/base_tratada_coimbra.xlsx` | Base de dados do projeto (aba `modelagem_mensal`) |
